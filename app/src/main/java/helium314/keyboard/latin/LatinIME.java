@@ -1186,6 +1186,16 @@ public class LatinIME extends InputMethodService implements
         return mInputLogic.getCurrentRecapitalizeState();
     }
 
+    /** The input connection, for features like the Tapquill AI refiner. */
+    public RichInputConnection getAiConnection() {
+        return mInputLogic.mConnection;
+    }
+
+    /** Tapquill AI refiner: refine the selected text (or the whole field). */
+    public void onAiRefine() {
+        helium314.keyboard.latin.ai.AiRefinerKt.onAiRefine(this, mInputLogic.mConnection);
+    }
+
     public boolean showInputPickerDialog() {
         if (isShowingOptionDialog()) return false;
         View keyboardView = mKeyboardSwitcher.getMainKeyboardView();

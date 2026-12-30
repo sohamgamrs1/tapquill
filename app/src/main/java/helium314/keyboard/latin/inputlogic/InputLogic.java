@@ -735,6 +735,9 @@ public final class InputLogic {
             case KeyCode.SETTINGS:
                 mLatinIME.launchSettings();
                 break;
+            case KeyCode.AI_REFINE:
+                mLatinIME.onAiRefine();
+                break;
             case KeyCode.ACTION_NEXT:
                 performEditorAction(EditorInfo.IME_ACTION_NEXT);
                 break;
