@@ -126,7 +126,7 @@ private fun showRefineDialog(
 ) {
     val context = getPlatformDialogThemeContext(ime)
     val resultView = TextView(context).apply {
-        text = "Refining…"
+        this.text = "Refining…"
         setPadding(48, 32, 48, 32)
         textSize = 16f
     }
